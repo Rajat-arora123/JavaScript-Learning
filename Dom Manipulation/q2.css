@@ -1,0 +1,13 @@
+.para{
+    text-align: center;
+    border: 2px solid black;
+    /* background-color: blue; */
+    /* color: antiquewhite; */
+}
+
+.newPara{
+    /* text-align: center; */
+    /* border: 2px solid red; */
+    background-color: aquamarine;
+    color: chocolate;
+}
