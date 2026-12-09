@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    text-align: center;
+    background-color: #D62839;
+    color: #175676;
+}
+.game{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    margin-top: 10vh;
+}
+
+.container{
+    height: 60vh;
+    width: 60vh;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border: 1px solid black;
+    gap: 5px;
+    background-color: #78BDE2;
+    font-size: 5vmin;
+    color: #BA324F;
+}
