@@ -1,0 +1,10 @@
+div{
+    height: 100px;
+    width: 100px;
+    border: 2px solid brown;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: aquamarine;
+    background-color: blueviolet;
+}
